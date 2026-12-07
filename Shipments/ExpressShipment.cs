@@ -8,6 +8,7 @@ namespace oop_session02.Shipments
     internal class ExpressShipment: Shipment
     {
 		private decimal extraFee;
+        
 
 		public decimal ExtraFee
 		{
@@ -25,7 +26,7 @@ namespace oop_session02.Shipments
             }
         }
         public ExpressShipment(
-
+            
             string trackingCode,
             string description,
             decimal weight,

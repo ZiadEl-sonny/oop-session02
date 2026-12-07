@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace oop_session02.Delivery
+namespace oop_session02
 {
     internal struct DeliveryAddress
     {

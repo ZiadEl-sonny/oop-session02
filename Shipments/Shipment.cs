@@ -7,7 +7,7 @@ namespace oop_session02.Shipments
 {
     internal class Shipment
     {
-
+        
         private string trackingCode;
         private string description;
         private decimal weight;
@@ -76,6 +76,7 @@ namespace oop_session02.Shipments
             string trackingCode,
             string description,
             decimal weight,
+  
             decimal deliveryFee,
             DeliveryAddress destination)
         {
@@ -96,6 +97,7 @@ namespace oop_session02.Shipments
             Weight = weight;
             DeliveryFee = deliveryFee;
             Destination = destination;
+            
         }
 
 
