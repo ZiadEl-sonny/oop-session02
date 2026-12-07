@@ -11,8 +11,32 @@
             //<-------------------------------------------------------------------------------->
 
             //b) Why are classes more suitable than structs for large applications?
-                // because it allows inheritance => code reuseablity
-                // it is reference type => sharing objects without coping the data every time.
+            // because it allows inheritance => code reusablity
+            // it is reference type => sharing objects without coping the data every time.
+
+
+
+            #endregion
+
+            #region question2
+            // a) Which class is the parent class?
+            // Shipment
+
+            //----------->
+            //b) Which class is the child class?
+            // ExpressShipment
+
+            //----------->
+            //c) What members are inherited by ExpressShipment?
+            //The TrackingCode property
+
+            //----------->
+            //d) Why is inheritance better than duplicating the same code in multiple classes?
+                // increase Code Reusablity.
+                // easy to maintain the code.
+
+
+
 
 
 
