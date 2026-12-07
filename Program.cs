@@ -32,8 +32,8 @@
 
             //----------->
             //d) Why is inheritance better than duplicating the same code in multiple classes?
-                // increase Code Reusablity.
-                // easy to maintain the code.
+            // increase Code Reusablity.
+            // easy to maintain the code.
 
 
 
@@ -41,6 +41,8 @@
 
 
             #endregion
+
+
         }
     }
 }
