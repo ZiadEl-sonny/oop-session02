@@ -1,8 +1,9 @@
-﻿using System;
+﻿using oop_session02.Shipments;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace oop_session02
+namespace oop_session02.Delivery
 {
     internal class DeliveryCenter
     {
@@ -64,6 +65,41 @@ namespace oop_session02
             }
 
             return false;
+        }
+
+        public bool RemoveShipment(string trackingCode)
+        {
+            for (int i = 0; i < shipments.Length; i++)
+            {
+                if (shipments[i] != null &&
+                    shipments[i].TrackingCode == trackingCode)
+                {
+                    for (int j = i; j < shipments.Length - 1; j++)
+                    {
+                        shipments[j] = shipments[j + 1];
+                    }
+
+                    shipments[shipments.Length - 1] = null;
+
+                    return true;
+                }
+            }
+
+            return false;
+        }
+
+        public void PrintAllShipments()
+        {
+            Console.WriteLine($" {CenterName} Shipments__");
+
+            foreach (Shipment shipment in shipments)
+            {
+                if (shipment != null)
+                {
+                    shipment.PrintShipment();
+                    Console.WriteLine("<============================>");
+                }
+            }
         }
 
     }

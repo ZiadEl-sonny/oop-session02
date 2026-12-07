@@ -1,8 +1,9 @@
-﻿using System;
+﻿using oop_session02.Delivery;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace oop_session02
+namespace oop_session02.Shipments
 {
     internal class Shipment
     {
